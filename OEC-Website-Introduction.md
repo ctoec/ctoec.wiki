@@ -1,14 +1,9 @@
+#Introduction
+The following wiki outlines the goals, main user groups, technology and features for the State of Connecticut's Office of Early Childhood website.  
 
-Last updated January 14, 2021 by Amelia Wellers 
-
-# Introduction  
-
-The following wiki outlines the OEC Website’s goals, main user groups, technology and features.  
-
-## Website Goals 
+## Website Users 
 The OEC Website is OEC’s face to the world. It serves as OEC’s home base for providing resources for families, providers, and advocates to help them achieve their goals. The website is designed to be widely accessible, easy to use and navigate, and fully mobile responsive.  
 
-### Users and Their Goals 
 The website was built using a human-centered design approach. Research and usability testing was performed in 2019 to better understand and build around the needs of OEC’s website users. 
 
 |Users|Goals|
@@ -22,20 +17,15 @@ The website was built using a human-centered design approach. Research and usabi
 
 All content is written using plain language in order to ensure that content is easy to read, understand and use. The main navigation of the website has been designed to shorten the path from the first interaction to the last interaction for each of the four user groups based on their goals. 
 
-## Technology and Design 
-
-### Content Management System (CMS) 
-
+## Content Management System (CMS) 
 The OEC Website is built using the WordPress CMS. Wordpress is a modern, widely used content management system that is open source and well-supported. It has a large variety of features and plug-ins that make it flexible to meet OEC’s needs over time. Wordpress is also the same platform used by other websites that OEC manages (e.g. B23, C4K, Thrive). 
 
-### Theme
-
+## Theme
 Benjamin is a flexible and feature-rich WordPess theme built according to USWDS‘s Design Principles and housed on ctoec.org’s github repository. The site also uses a companion plugin called Franklin. This theme is Section 508 accessibility compliant by design. 
 
-### Gutenberg Editor 
-Wordpress’s default editor is Gutenberg built by the WordPress core development team. This allows non-developers to engage in flexible content creation using a default library of content blocks. Block Lab has also been included for building custom blocks.   
+Wordpress uses the default editor, Gutenberg, built by the WordPress core development team. This allows non-developers to engage in flexible content creation using a default library of content blocks. Block Lab has also been included for building custom blocks.   
 
-### Plugins 
+## Plugins 
 The website uses a variety of additional plugins to assist with content and security maintenance. All plugins have been vetted to ensure that the website remains accessible and easy to use across all devices. 
 
 ## Environments  
