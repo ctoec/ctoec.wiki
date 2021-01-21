@@ -1,4 +1,4 @@
-#Introduction
+##Introduction
 The following wiki outlines the goals, main user groups, technology and features for the State of Connecticut's Office of Early Childhood website.  
 
 ## Website Users 
